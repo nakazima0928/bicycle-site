@@ -1,0 +1,53 @@
+@media all and (max-width: 1000px) {
+  header {
+    padding: 0 20px;
+  }
+
+  .content {
+    /* flexの方向を縦に変更 */
+    flex-direction: column;
+    /* アイテムを中央に配置 */
+    align-items: center;
+    /* 横方向のpaddingを調整 */
+    padding: 0 20px;
+  }
+
+  .content-text {
+    width: 80%; /* .content要素の幅に対して70%に調整 */
+    /* text-align: left; */ /* 両端揃えにするためコメントアウト */
+  }
+
+  .items {
+    /* flexの方向を縦に変更 */
+    flex-direction: column;
+    /* アイテムを中央に配置 */
+    align-items: center;
+    /* 横方向のpaddingを調整 */
+    padding: 0 20px;
+  }
+
+  .item {
+    /* 各アイテムの幅を広げる */
+    width: 80%;
+    /* アイテム間の縦の隙間を調整 */
+    margin-bottom: 30px;
+  }
+
+  .detail-wrapper {
+    /* flexの方向を縦に変更 */
+    flex-direction: column;
+    /* アイテムを中央に配置 */
+    align-items: center;
+    /* 横方向のpaddingを調整 */
+    padding: 0 20px;
+  }
+
+  .detail-title h3 {
+    font-size: 18px;
+    padding: 30px 20px;
+  }
+
+  .detail-text p {
+    padding: 0 20px;
+  }
+}
